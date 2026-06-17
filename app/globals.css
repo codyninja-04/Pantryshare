@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Mapbox brings its own CSS in via the component, this just keeps the
+   default popup looking at home in a Tailwind world. */
+.mapboxgl-popup-content {
+  border-radius: 0.875rem;
+  padding: 0;
+  box-shadow: 0 10px 25px -5px rgb(0 0 0 / 0.18);
+  overflow: hidden;
+}
+
+.mapboxgl-popup-close-button {
+  font-size: 1.1rem;
+  padding: 0.25rem 0.5rem;
+}
